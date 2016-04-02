@@ -1,7 +1,5 @@
 Welcome to the BronzeSkiesRecords wiki!
 
-#WE HATE MARCO!
+#SAME FISHY
 
-```py
-print("Kill yourself")
-```
+how the fuck can I ban people from editing this?
